@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fultuli's Creation | Premium Sarees</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff5f7;
+        }
+        header {
+            background: linear-gradient(90deg, #8b0000, #c2185b);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        h1 { margin: 0; font-size: 32px; }
+        .tagline { font-size: 16px; margin-top: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.08);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #c2185b;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .contact {
+            background: #8b0000;
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #c2185b;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fultuli's Creation</h1>
+    <div class="tagline">Elegant Cotton | Handloom | Silk | Kantha | Baluchari Sarees</div>
+</header>
+
+<div class="container">
+
+    <div class="product">
+        <h2>Cotton Saree</h2>
+        <img src="https://via.placeholder.com/500x400" alt="Cotton Saree">
+        <p>Soft and breathable cotton saree, perfect for daily elegance.</p>
+        <p class="price">Starting from ₹999</p>
+        <a class="btn" href="https://wa.me/919892277619">Order on WhatsApp</a>
+    </div>
+
+    <div class="product">
+        <h2>Handloom Saree</h2>
+        <img src="https://via.placeholder.com/500x400" alt="Handloom Saree">
+        <p>Authentic handwoven saree crafted with traditional artistry.</p>
+        <p class="price">Starting from ₹1999</p>
+        <a class="btn" href="https://wa.me/919892277619">Order on WhatsApp</a>
+    </div>
+
+    <div class="product">
+        <h2>Batik Saree</h2>
+        <img src="https://via.placeholder.com/500x400" alt="Batik Saree">
+        <p>Beautiful batik prints with vibrant handcrafted patterns.</p>
+        <p class="price">Starting from ₹1499</p>
+        <a class="btn" href="https://wa.me/919892277619">Order on WhatsApp</a>
+    </div>
+
+    <div class="product">
+        <h2>Silk Saree</h2>
+        <img src="https://via.placeholder.com/500x400" alt="Silk Saree">
+        <p>Premium silk sarees perfect for weddings and festive occasions.</p>
+        <p class="price">Starting from ₹2999</p>
+        <a class="btn" href="https://wa.me/919892277619">Order on WhatsApp</a>
+    </div>
+
+    <div class="product">
+        <h2>Kantha Stitch Saree</h2>
+        <img src="https://via.placeholder.com/500x400" alt="Kantha Saree">
+        <p>Hand-embroidered Kantha stitch sarees showcasing fine craftsmanship.</p>
+        <p class="price">Starting from ₹2499</p>
+        <a class="btn" href="https://wa.me/919892277619">Order on WhatsApp</a>
+    </div>
+
+    <div class="product">
+        <h2>Baluchari Saree</h2>
+        <img src="https://via.placeholder.com/500x400" alt="Baluchari Saree">
+        <p>Traditional Baluchari sarees with mythological motifs and rich pallu design.</p>
+        <p class="price">Starting from ₹3999</p>
+        <a class="btn" href="https://wa.me/919892277619">Order on WhatsApp</a>
+    </div>
+
+    <div class="contact">
+        <h2>Contact Information</h2>
+        <p><strong>Owner:</strong> Mrs. Soma Roy</p>
+        <p><strong>Phone:</strong> 9892277619</p>
+
+        <h3>Navi Mumbai Address:</h3>
+        <p>A-3, Himbindu CHS, Plot No. 18,<br>
+        Sector 10, Vashi, Navi Mumbai<br>
+        PIN - 400703</p>
+
+        <h3>Kolkata Address:</h3>
+        <p>BG - 5, 1st Floor, Sector 2,<br>
+        Saltlake City, Kolkata, West Bengal<br>
+        PIN - 700091</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Fultuli's Creation | All Rights Reserved
+</footer>
+
+</body>
+</html>
